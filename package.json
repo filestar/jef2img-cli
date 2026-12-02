@@ -14,7 +14,7 @@
   "homepage": "https://github.com/filestar/jef2img-cli#readme",
   "dependencies": {
     "jef2img": "1.0.0",
-    "minimist": "1.2.5"
+    "minimist": "1.2.8"
   },
   "bin": {
     "jef2img": "index"
