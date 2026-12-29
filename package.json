@@ -12,6 +12,9 @@
     "url": "https://github.com/filestar/jef2img-cli/issues"
   },
   "homepage": "https://github.com/filestar/jef2img-cli#readme",
+  "overrides": {
+    "canvas": "3.2.5"
+  },
   "dependencies": {
     "jef2img": "1.0.0",
     "minimist": "1.2.8"
